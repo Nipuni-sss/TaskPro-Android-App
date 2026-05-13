@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer Border (Dark Purple) -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#3F2B96"/>
+        </shape>
+    </item>
+
+    <!-- Inner White Circle -->
+    <item
+        android:top="10dp"
+        android:bottom="10dp"
+        android:left="10dp"
+        android:right="10dp">
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFF"/>
+        </shape>
+    </item>
+
+    <!-- Green Checkmark -->
+    <item
+        android:top="45dp"
+        android:bottom="45dp"
+        android:left="45dp"
+        android:right="45dp"
+        android:drawable="@drawable/ic_check"/>
+</layer-list>
